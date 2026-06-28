@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Empire",
+  "description": "An interactive Ludo King clone featuring real-time simulated multiplayer matchmaker, intelligent AI opponents, interactive simulated live voice chat channels, emoji responses, and local leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
