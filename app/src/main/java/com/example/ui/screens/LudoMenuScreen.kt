@@ -689,11 +689,11 @@ fun LudoKingBrandingTitle() {
             Spacer(modifier = Modifier.height(6.dp))
 
             Text(
-                text = "EMPIRE",
+                text = "EMPEROR",
                 fontSize = 24.sp,
                 fontWeight = FontWeight.Black,
                 color = Color(0xFFFFD700),
-                letterSpacing = 6.sp,
+                letterSpacing = 4.sp,
                 textAlign = TextAlign.Center,
                 modifier = Modifier.shadow(2.dp)
             )
